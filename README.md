@@ -1,4 +1,4 @@
-Hi there 👋 I am Andres Quan, a computer scientist currently pursuing a PhD at the [University of New Mexico](http://www.unm.edu/). I received my bachelor's degree from the [New Mexico Institute of Mining and Technology](http://www.nmt.edu/) and my master's degree from the University of New Mexico. I currently work at [Los Alamos National Laboratory](https://www.lanl.gov/).
+Hi there 👋 I am Andres Quan, an HPC Engineer at [Los Alamos National Laboratory](https://www.lanl.gov/). I received my bachelor's degree from the [New Mexico Institute of Mining and Technology](http://www.nmt.edu/) and my master's degree from the [University of New Mexico](http://www.unm.edu/).
 
 ### :computer: Languages and Technologies
 <div align="center">
@@ -17,6 +17,8 @@ Hi there 👋 I am Andres Quan, a computer scientist currently pursuing a PhD at
 <div align="center">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" title="Docker" alt="Docker" width="40" height="40"/>&nbsp;
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/gitlab/gitlab-original.svg" title="GitLab" alt="GitLab" width="40" height="40"/>&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kubernetes/kubernetes-original.svg" title="Kubernetes" alt="Kubernetes" width="40" height="40"/>&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redhat/redhat-original.svg" title="Red Hat OpenShift" alt="Red Hat OpenShift" width="40" height="40"/>&nbsp;
 </div>
 
 <!--
